@@ -20,7 +20,7 @@ export default function CameraGalleryApp() {
     setHasGalleryPermission(galleryStatus.status === 'granted');
 
     if (galleryStatus.status !== 'granted') {
-      Alert.alert('Permiso denegado', 'Rifate el acceso de tu galeria krnal.');
+      Alert.alert('Permiso denegado', 'Permite acceso a tu galeria.');
     }
   };
   const takePicture = async () => {
@@ -48,7 +48,7 @@ export default function CameraGalleryApp() {
 
   const pickImageFromGallery = async () => {
     if (!hasGalleryPermission) {
-      Alert.alert('Permiso denegado', 'Rifate el acceso de tu galeria krnal.');
+      Alert.alert('Permiso denegado', 'Permite acceso a tu galeria.');
       return;
     }
     try {
